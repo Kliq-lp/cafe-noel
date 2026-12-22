@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOËL CAFÉ — Uma xícara cheia de Natal</title>
+<meta name="description" content="Chocolate quente de Natal: cada rolagem traz um ingrediente.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topo">
+  <a class="logo" href="#">NOËL CAFÉ</a>
+  <nav>
+    <a href="#cardapio">Cardápio de Natal</a>
+    <a href="#cardapio">Nosso Café</a>
+    <a href="#cardapio">Locais</a>
+  </nav>
+  <a class="btn-linha" href="https://wa.me/5519999999999?text=Ol%C3%A1!%20Quero%20pedir%20o%20chocolate%20quente%20de%20Natal.">Pedir agora</a>
+</header>
+
+<section class="historia" id="historia">
+  <div class="palco" id="palco">
+    <video class="video" id="videoCafe" src="cafe.mp4" muted playsinline preload="auto"
+      aria-label="Animação do chocolate quente de Natal sendo montado na caneca"></video>
+    <div class="tinta" id="tinta"></div>
+    <canvas id="neve"></canvas>
+    <div class="veu"></div>
+
+    <div class="textos">
+      <div class="texto" data-texto="0">
+        <p class="numero">01 <span>/</span> a edição de Natal</p>
+        <h1>uma xícara cheia<br>de <em>Natal.</em></h1>
+        <p class="sub">calor em cada gole.</p>
+        <p class="role">role para revelar <span>↓</span></p>
+      </div>
+      <div class="texto" data-texto="1">
+        <p class="numero">02 <span>/</span> indulgência festiva</p>
+        <h1>mais doce<br>que a <em>neve.</em></h1>
+        <p class="sub">chocolate rico, chantilly macio como nuvem.</p>
+      </div>
+      <div class="texto texto-final" data-texto="2">
+        <p class="numero">03 <span>/</span> edição limitada</p>
+        <h1>prove.<br>saboreie.<br><em>celebre.</em></h1>
+        <p class="sub">seu ritual favorito de inverno.</p>
+        <a class="btn" href="#cardapio">Explore o cardápio de Natal →</a>
+      </div>
+    </div>
+
+    <div class="pontos" id="pontos"><span></span><span></span><span></span></div>
+  </div>
+</section>
+
+<section class="secao" id="cardapio">
+  <p class="kicker">edição de Natal</p>
+  <h2 class="titulo-secao">cardápio da estação</h2>
+  <div class="lista" id="lista"></div>
+  <p class="obs">Servidos na caneca vermelha da casa · edição limitada de dezembro</p>
+</section>
+
+<footer>
+  <p class="logo">NOËL CAFÉ</p>
+  <p>Rua Exemplo, 123 — Campinas/SP · todos os dias, 8h às 22h</p>
+  <p><a href="https://wa.me/5519999999999">(19) 99999-9999</a> · @noelcafe.exemplo</p>
+  <p class="rodape-obs">Modelo de landing page — troque nome, preços, endereço e WhatsApp pelos dados reais.</p>
+</footer>
+
+<a class="zap" href="https://wa.me/5519999999999?text=Ol%C3%A1!%20Quero%20pedir%20o%20chocolate%20quente%20de%20Natal." target="_blank" rel="noopener" aria-label="Pedir pelo WhatsApp">
+  <svg viewBox="0 0 24 24" width="28" height="28" fill="#fff" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.6-.4zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4a9.8 9.8 0 1 1 8.3 4.6zm0-21.6C5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.6A11.7 11.7 0 0 0 12 23.8c6.5 0 11.8-5.3 11.8-11.8S18.5.2 12 .2z"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
